@@ -204,6 +204,7 @@
 }
 .link-btn__label { flex: 1; font-size: 14px; font-weight: 600; }
 .link-btn__ext { color: var(--text-muted); flex-shrink: 0; }
+<<<<<<< HEAD
 
 /* Posts grid */
 .posts-section { padding: 0 20px 80px; }
@@ -294,3 +295,5 @@
   inset: 0;
   z-index: 199;
 }
+=======
+>>>>>>> 1849e9ee103fd5780794961606f2e995fca00e52

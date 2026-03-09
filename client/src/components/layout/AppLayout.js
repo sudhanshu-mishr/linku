@@ -1,11 +1,20 @@
+<<<<<<< HEAD
 import { NavLink } from 'react-router-dom';
 import { Home, MessageCircle, User, Sparkles } from 'lucide-react';
+=======
+import { NavLink, useNavigate } from 'react-router-dom';
+import { Home, MessageCircle, User, Search, Bell } from 'lucide-react';
+>>>>>>> 1849e9ee103fd5780794961606f2e995fca00e52
 import { useAuth } from '../../context/AuthContext';
 import { Avatar } from '../ui';
 import './layout.css';
 
 export default function AppLayout({ children }) {
   const { user } = useAuth();
+<<<<<<< HEAD
+=======
+  const navigate = useNavigate();
+>>>>>>> 1849e9ee103fd5780794961606f2e995fca00e52
 
   return (
     <div className="app-layout">
@@ -21,6 +30,7 @@ export default function AppLayout({ children }) {
             </>
           )}
         </NavLink>
+<<<<<<< HEAD
 
         <NavLink to="/linku" className="nav-item nav-item--linku">
           {({ isActive }) => (
@@ -33,6 +43,18 @@ export default function AppLayout({ children }) {
           )}
         </NavLink>
 
+=======
+        <NavLink to="/search" className="nav-item">
+          {({ isActive }) => (
+            <>
+              <div className={`nav-item__icon${isActive ? ' active' : ''}`}>
+                <Search size={22} />
+              </div>
+              <span>Search</span>
+            </>
+          )}
+        </NavLink>
+>>>>>>> 1849e9ee103fd5780794961606f2e995fca00e52
         <NavLink to="/messages" className="nav-item">
           {({ isActive }) => (
             <>
@@ -43,7 +65,10 @@ export default function AppLayout({ children }) {
             </>
           )}
         </NavLink>
+<<<<<<< HEAD
 
+=======
+>>>>>>> 1849e9ee103fd5780794961606f2e995fca00e52
         <NavLink to="/profile/me" className="nav-item">
           {({ isActive }) => (
             <>

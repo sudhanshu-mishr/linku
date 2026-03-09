@@ -11,10 +11,14 @@
 .app-content {
   flex: 1;
   overflow-y: auto;
+<<<<<<< HEAD
   padding-bottom: 64px;
   /* full height for reel pages */
   display: flex;
   flex-direction: column;
+=======
+  padding-bottom: 72px; /* space for bottom nav */
+>>>>>>> 1849e9ee103fd5780794961606f2e995fca00e52
 }
 
 /* Bottom navigation */
@@ -110,6 +114,7 @@
   transition: all var(--transition);
 }
 .page-header__back:hover { background: var(--border); }
+<<<<<<< HEAD
 
 /* LinkU special nav item */
 .nav-item--linku .nav-item__icon--linku.active {
@@ -123,3 +128,5 @@
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
+=======
+>>>>>>> 1849e9ee103fd5780794961606f2e995fca00e52

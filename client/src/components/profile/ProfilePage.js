@@ -4,11 +4,19 @@ import toast from 'react-hot-toast';
 import {
   Instagram, Twitter, Youtube, Linkedin, Link2, Lock, Globe,
   Edit3, MessageCircle, UserPlus, UserCheck, UserX, MoreVertical,
+<<<<<<< HEAD
   Camera, ExternalLink, Share2, ChevronLeft, Heart, Trash2,
 } from 'lucide-react';
 import {
   getProfile, followUser, unfollowUser, blockUser, reportUser,
   updateProfile, updateLinks, getUserPosts, likePost, deletePost,
+=======
+  Camera, ExternalLink, Share2, ChevronLeft,
+} from 'lucide-react';
+import {
+  getProfile, followUser, unfollowUser, acceptFollow, blockUser, reportUser,
+  updateProfile, updateLinks,
+>>>>>>> 1849e9ee103fd5780794961606f2e995fca00e52
 } from '../../utils/api';
 import { useAuth } from '../../context/AuthContext';
 import { Avatar, Button, Toggle, Input, Modal, Badge, Chip, Empty } from '../ui';
@@ -30,6 +38,7 @@ export default function ProfilePage() {
   const { user: me, setUser } = useAuth();
   const navigate = useNavigate();
 
+<<<<<<< HEAD
   // isSelf: route is /profile/me OR username matches logged-in user
   const isSelf = !username || username === 'me' || username === me?.username;
   const targetUsername = isSelf ? me?.username : username;
@@ -559,6 +568,8 @@ export default function ProfilePage() {
   const { user: me, setUser } = useAuth();
   const navigate = useNavigate();
 
+=======
+>>>>>>> 1849e9ee103fd5780794961606f2e995fca00e52
   const isSelf = username === 'me' || username === me?.username;
   const [profile, setProfile] = useState(null);
   const [connectionStatus, setConnectionStatus] = useState(null);

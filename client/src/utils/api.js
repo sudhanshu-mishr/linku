@@ -60,6 +60,7 @@ export const reactToMessage = (msgId, emoji) => api.post(`/messages/${msgId}/rea
 
 // Stickers
 export const getStickers = () => api.get('/stickers');
+<<<<<<< HEAD
 
 // Posts
 export const getFeedPosts = (page = 1) => api.get('/posts/feed', { params: { page } });
@@ -70,3 +71,5 @@ export const createPost = (formData) => api.post('/posts', formData, {
 });
 export const likePost = (id) => api.post(`/posts/${id}/like`);
 export const deletePost = (id) => api.delete(`/posts/${id}`);
+=======
+>>>>>>> 1849e9ee103fd5780794961606f2e995fca00e52

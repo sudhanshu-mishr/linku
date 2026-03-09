@@ -8,7 +8,10 @@ import ProfilePage from './components/profile/ProfilePage';
 import ChatListPage from './components/chat/ChatListPage';
 import ChatThreadPage from './components/chat/ChatThreadPage';
 import LinkInBioPage from './components/profile/LinkInBioPage';
+<<<<<<< HEAD
 import LinkUPage from './components/linku/LinkUPage';
+=======
+>>>>>>> 1849e9ee103fd5780794961606f2e995fca00e52
 import './components/ui/styles.css';
 
 function ProtectedRoute({ children }) {
@@ -60,7 +63,11 @@ function AppRoutes() {
 
       {/* Protected routes with app layout */}
       <Route path="/discover" element={<ProtectedRoute><AppLayout><DiscoverPage /></AppLayout></ProtectedRoute>} />
+<<<<<<< HEAD
       <Route path="/linku" element={<ProtectedRoute><AppLayout><LinkUPage /></AppLayout></ProtectedRoute>} />
+=======
+      <Route path="/search" element={<ProtectedRoute><AppLayout><DiscoverPage /></AppLayout></ProtectedRoute>} />
+>>>>>>> 1849e9ee103fd5780794961606f2e995fca00e52
       <Route path="/profile/me" element={<ProtectedRoute><AppLayout><ProfilePage /></AppLayout></ProtectedRoute>} />
       <Route path="/u/:username" element={<ProtectedRoute><AppLayout><ProfilePage /></AppLayout></ProtectedRoute>} />
       <Route path="/messages" element={<ProtectedRoute><AppLayout><ChatListPage /></AppLayout></ProtectedRoute>} />

@@ -14,7 +14,10 @@ const userRoutes = require('./routes/users');
 const connectionRoutes = require('./routes/connections');
 const messageRoutes = require('./routes/messages');
 const stickerRoutes = require('./routes/stickers');
+<<<<<<< HEAD
 const postRoutes = require('./routes/posts');
+=======
+>>>>>>> 1849e9ee103fd5780794961606f2e995fca00e52
 const { wsHandler } = require('./utils/websocket');
 
 const app = express();
@@ -50,7 +53,10 @@ app.use(cookieParser());
 
 // Static files
 app.use('/public', express.static(path.join(__dirname, '../public')));
+<<<<<<< HEAD
 app.use('/uploads', express.static(path.join(__dirname, '../uploads')));
+=======
+>>>>>>> 1849e9ee103fd5780794961606f2e995fca00e52
 
 // API Routes
 app.use('/api/auth', authRoutes);
@@ -58,7 +64,10 @@ app.use('/api/users', userRoutes);
 app.use('/api/connections', connectionRoutes);
 app.use('/api/messages', messageRoutes);
 app.use('/api/stickers', stickerRoutes);
+<<<<<<< HEAD
 app.use('/api/posts', postRoutes);
+=======
+>>>>>>> 1849e9ee103fd5780794961606f2e995fca00e52
 
 // WebSocket endpoint
 app.ws('/ws', wsHandler);
